@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad · DocuMaster</title>
+<meta name="description" content="Qué datos trata DocuMaster, para qué, con quién se comparten y cómo borrarlos.">
+<link rel="stylesheet" href="styles.css">
+<link rel="alternate" hreflang="en" href="en/privacy.html">
+</head>
+<body>
+<header><div class="bar">
+  <a class="brand" href="index.html">DocuMaster</a>
+  <nav>
+    <a href="privacidad.html" aria-current="page">Privacidad</a>
+    <a href="terminos.html">Términos</a>
+    <a href="eliminar-cuenta.html">Eliminar cuenta</a>
+    <a href="en/privacy.html" lang="en">English</a>
+  </nav>
+</div></header>
+<main>
+<h1>Política de privacidad</h1>
+<p class="updated">Última actualización: 1 de diciembre de 2026</p>
+
+<p>DocuMaster es una app para Android que sirve para ver, editar, escanear, convertir y firmar documentos. Esta política explica qué datos trata la app, para qué, con quién se comparten y cómo puedes borrarlos. Describe lo que hace la app de verdad, función por función.</p>
+
+<div class="summary">
+<strong>En pocas palabras</strong>
+<ul>
+  <li>Puedes usar DocuMaster <strong>sin cuenta</strong>. Casi todo funciona sin conexión y tus documentos se quedan en tu teléfono.</li>
+  <li>Solo salen del teléfono los datos de las funciones que tú usas: la cuenta y su nube, convertir Office a PDF, el asistente de IA en la nube, Google Drive y Dropbox.</li>
+  <li><strong>No vendemos datos.</strong> Tampoco mostramos anuncios, ni hacemos seguimiento publicitario, ni usamos herramientas de analítica.</li>
+  <li>Puedes eliminar tu cuenta y todo lo que guardaste en la nube desde la propia app: <em>Perfil → Eliminar mi cuenta</em>.</li>
+</ul>
+</div>
+
+<h2>1. Responsable y contacto</h2>
+<p>Los datos los trata el desarrollador de DocuMaster (paquete <code>com.tecnodev.documaster</code>). Si tienes cualquier pregunta o quieres ejercer tus derechos, escribe a <a href="mailto:cerronsotokleideranthony@gmail.com">cerronsotokleideranthony@gmail.com</a>.</p>
+
+<h2>2. Lo que se queda en tu teléfono</h2>
+<p>Esto <strong>no se envía a ningún servidor</strong>:</p>
+<ul>
+  <li><strong>Documentos y archivos:</strong> los que abres, creas, escaneas o editas. También las versiones anteriores que guarda la app (las 5 últimas de cada documento) y la lista de «Actividad» (lo que hiciste con cada documento).</li>
+  <li><strong>Escáner y reconocimiento de texto (OCR):</strong> las fotos se procesan en el teléfono. El escáner de documentos de Google funciona dentro de los servicios de Google Play del teléfono, y las fotos no se suben.</li>
+  <li><strong>Traducción de PDF y detección del idioma:</strong> se hacen en el teléfono con ML Kit de Google. Lo único que se descarga son los paquetes de idioma la primera vez que los usas.</li>
+  <li><strong>IA en el teléfono (Qwen2.5):</strong> el modelo se descarga solo si tú lo pides y funciona sin conexión. Lo que le preguntas no sale del teléfono.</li>
+  <li><strong>Certificados digitales (firma con certificado):</strong> se guardan en el almacenamiento privado de la app. La contraseña del certificado no se guarda nunca: se pide cada vez que firmas.</li>
+  <li><strong>Ajustes y preferencias:</strong> tema, idioma, accesos rápidos y similares.</li>
+</ul>
+
+<h2>3. Datos que salen del teléfono, función por función</h2>
+
+<h3>3.1 Cuenta (opcional)</h3>
+<p>Puedes crear una cuenta con tu correo electrónico (te enviamos un código) o con tu cuenta de Google. Guardamos:</p>
+<ul>
+  <li>tu correo electrónico y un identificador de usuario;</li>
+  <li>el nombre y la foto de perfil, si los añades (la foto, de 1 MB como máximo);</li>
+  <li>los datos técnicos de la sesión que necesita el servicio de autenticación.</li>
+</ul>
+<p>Si entras con Google, Google nos facilita tu nombre, tu correo y tu foto pública de perfil. La cuenta la gestiona <strong>Supabase</strong>, nuestro proveedor de base de datos y almacenamiento, en servidores de São Paulo (Brasil).</p>
+
+<h3>3.2 Nube personal y sincronización (solo con cuenta)</h3>
+<p>Con la sesión iniciada, DocuMaster puede guardar en tu nube privada:</p>
+<ul>
+  <li>los documentos que sincronizas, con su nombre, tipo, tamaño y una huella (hash) para detectar cambios;</li>
+  <li>tus carpetas y favoritos;</li>
+  <li>«Mis firmas» (los trazos de tus firmas guardadas);</li>
+  <li>algunos ajustes (tema, idioma y accesos rápidos).</li>
+</ul>
+<p>Todo se guarda en Supabase, en un espacio privado: unas reglas de acceso hacen que <strong>cada usuario solo pueda leer y cambiar lo suyo</strong>. Los datos viajan cifrados (HTTPS).</p>
+
+<h3>3.3 Convertir Word, Excel y PowerPoint a PDF</h3>
+<p>Si conviertes un documento de Office a PDF con la sesión iniciada, el archivo se envía a nuestra función de conversión. Esta función lo pasa a un servicio de conversión propio alojado en Google Cloud (Chile). El archivo se convierte <strong>en memoria y no se guarda</strong>: se te devuelve el PDF y se descarta. Solo anotamos cuántas conversiones haces al día, para aplicar el límite diario de uso. Sin sesión, la conversión se hace en el teléfono.</p>
+
+<h3>3.4 Asistente de IA en la nube</h3>
+<p>Si usas el asistente con la sesión iniciada, se envían tu pregunta y el texto del documento que eliges, a través de nuestro servidor, a <strong>Anthropic</strong> (modelos Claude), que genera la respuesta. No guardamos el contenido de esas consultas. Solo contamos cuántas haces al día, para aplicar el límite diario. Anthropic trata estos datos como proveedor de servicio según sus condiciones comerciales y <a href="https://www.anthropic.com/legal/privacy">su política de privacidad</a>. Si prefieres que nada salga del teléfono, usa la IA en el teléfono (apartado 2).</p>
+
+<h3>3.5 Google Drive, Dropbox y OneDrive (opcional)</h3>
+<p>Si conectas una de estas nubes, los archivos viajan <strong>directamente entre tu teléfono y ese servicio</strong>, sin pasar por nuestros servidores:</p>
+<ul>
+  <li><strong>Google Drive:</strong> solo pedimos el permiso <code>drive.file</code>, que da acceso únicamente a los archivos que tú eliges o que crea DocuMaster, no al resto de tu Drive.</li>
+  <li><strong>Dropbox:</strong> los archivos que eliges, y los que subes desde la app.</li>
+  <li><strong>OneDrive:</strong> aparece como «Próximamente». Cuando esté disponible, funcionará igual, con el permiso mínimo de archivos.</li>
+</ul>
+<p>Los permisos de acceso (tokens) se guardan cifrados en el teléfono. Al pulsar «Desconectar» se borran. Lo que hagan estos servicios con tus archivos se rige por sus propias políticas de privacidad.</p>
+
+<h3>3.6 Notificaciones</h3>
+<p>Para enviarte avisos (por ejemplo, de sincronización), usamos Firebase Cloud Messaging de Google. Si tienes cuenta, guardamos el identificador de notificaciones de tu dispositivo junto a ella. En Android 13 o superior, la app te pide permiso antes de mostrar notificaciones.</p>
+
+<h3>3.7 Informes de fallos</h3>
+<p>Si la app se cierra por un error, envía un informe técnico a Firebase Crashlytics (Google). El informe incluye el modelo del teléfono, la versión de Android y de la app, la traza del error y un identificador de instalación. No incluye el contenido de tus documentos. Puedes desactivar estos informes en <em>Perfil → Enviar informes de fallos</em>.</p>
+
+<h3>3.8 Servicios de Google en el teléfono</h3>
+<p>El escáner de documentos, el reconocimiento de texto y la traducción usan ML Kit y los servicios de Google Play. Procesan tus documentos en el teléfono, pero Google puede recibir métricas técnicas de uso y rendimiento de estas funciones, según sus <a href="https://developers.google.com/ml-kit/terms">condiciones de ML Kit</a>. Los paquetes de idioma y el modelo de IA local se descargan de los servidores de Google y de GitHub.</p>
+
+<h2>4. Permisos de Android</h2>
+<table>
+<thead><tr><th>Permiso</th><th>Para qué</th></tr></thead>
+<tbody>
+<tr><td>Cámara</td><td>Escanear documentos con la cámara de DocuMaster y hacer la foto de perfil. Solo se usa cuando la abres tú.</td></tr>
+<tr><td>Acceso a todos los archivos</td><td>Opcional, solo para «Mi almacenamiento»: explorar y organizar los documentos de tu teléfono como un gestor de archivos. Sin este permiso, la app funciona con el selector de archivos del sistema.</td></tr>
+<tr><td>Almacenamiento (Android 10 o anterior)</td><td>Leer y guardar documentos en teléfonos antiguos.</td></tr>
+<tr><td>Internet y estado de la red</td><td>Cuenta, nube, conversión, asistente en la nube y descargas. La app comprueba si hay conexión antes de intentarlo.</td></tr>
+<tr><td>Notificaciones</td><td>Mostrar avisos de la app.</td></tr>
+<tr><td>Servicio en primer plano, mantener activo e inicio del sistema</td><td>Terminar descargas largas (como el modelo de IA) y sincronizaciones pendientes, aunque cierres la app o reinicies el teléfono.</td></tr>
+<tr><td>NFC, huella y biometría</td><td>Los declara la biblioteca de inicio de sesión de Microsoft (para llaves de seguridad), que se incluye para OneDrive. DocuMaster no los usa para nada más.</td></tr>
+</tbody>
+</table>
+
+<h2>5. Para qué usamos los datos y con qué base</h2>
+<ul>
+  <li><strong>Darte el servicio que pides</strong> (cuenta, nube, conversión, asistente, notificaciones): es necesario para prestarte lo que usas.</li>
+  <li><strong>Mantener la app estable</strong> (informes de fallos) y <strong>evitar abusos</strong> (límites diarios de conversión y de IA): es nuestro interés legítimo, y los informes de fallos los puedes desactivar.</li>
+  <li><strong>No usamos tus datos para publicidad, ni para perfilarte, ni para entrenar modelos de IA.</strong></li>
+</ul>
+
+<h2>6. Con quién se comparten</h2>
+<p>Solo con los proveedores que hacen funcionar cada función, como encargados del tratamiento:</p>
+<table>
+<thead><tr><th>Proveedor</th><th>Qué recibe</th></tr></thead>
+<tbody>
+<tr><td>Supabase</td><td>Cuenta, perfil, nube personal y sincronización, contadores de uso.</td></tr>
+<tr><td>Google (Cloud, Firebase, ML Kit, inicio de sesión)</td><td>Archivos en conversión (no se guardan), identificador de notificaciones, informes de fallos, inicio de sesión con Google y métricas técnicas de ML Kit.</td></tr>
+<tr><td>Anthropic</td><td>Preguntas y texto enviados al asistente en la nube.</td></tr>
+<tr><td>Google Drive, Dropbox, Microsoft</td><td>Solo si conectas tu cuenta de ese servicio.</td></tr>
+</tbody>
+</table>
+<p>No vendemos ni alquilamos datos. Solo los entregaríamos a una autoridad si la ley nos obliga.</p>
+
+<h2>7. Transferencias internacionales</h2>
+<p>Algunos proveedores tratan los datos fuera de tu país: Brasil (Supabase), Chile (conversión), Estados Unidos y otros países (Google, Anthropic). En todos los casos, los datos viajan cifrados y los proveedores aplican medidas de seguridad propias de su sector.</p>
+
+<h2>8. Cuánto tiempo se conservan</h2>
+<ul>
+  <li><strong>Cuenta y nube:</strong> mientras tengas la cuenta. Si la eliminas, se borran al momento tus archivos de la nube, tu foto, tu perfil y todo lo sincronizado. Las copias de seguridad internas del proveedor se renuevan periódicamente.</li>
+  <li><strong>Archivos enviados a convertir y consultas al asistente:</strong> no los guardamos. Los contadores diarios de uso se borran con la cuenta.</li>
+  <li><strong>Informes de fallos:</strong> los conserva Firebase Crashlytics durante un tiempo limitado (90 días, según Google).</li>
+  <li><strong>En el teléfono:</strong> hasta que los borres o desinstales la app. Si tienes activada la copia de seguridad de Android, el sistema puede incluir en tu copia de Google los documentos y ajustes de la app (la sesión queda excluida).</li>
+</ul>
+
+<h2>9. Seguridad</h2>
+<p>Las conexiones van cifradas (HTTPS/TLS). La nube personal tiene reglas que impiden que un usuario vea los datos de otro. La sesión y los permisos de las nubes conectadas se guardan cifrados en el teléfono. Las claves de los servicios están en el servidor y nunca dentro de la app.</p>
+
+<h2>10. Tus derechos</h2>
+<p>Puedes acceder a tus datos, corregirlos, eliminarlos, oponerte a su tratamiento o pedir una copia. Gran parte lo puedes hacer desde la app: editar tu perfil, desactivar los informes de fallos, desconectar nubes y eliminar tu cuenta. Para todo lo demás, escribe a <a href="mailto:cerronsotokleideranthony@gmail.com">cerronsotokleideranthony@gmail.com</a> y te responderemos en un plazo razonable. También puedes reclamar ante la autoridad de protección de datos de tu país (en el Perú, la Autoridad Nacional de Protección de Datos Personales). Cómo borrar todo, paso a paso: <a href="eliminar-cuenta.html">Eliminar la cuenta y los datos</a>.</p>
+
+<h2>11. Menores</h2>
+<p>DocuMaster no está dirigida a menores de 14 años y no recoge a sabiendas datos de menores de esa edad. Si crees que un menor nos ha dado datos, escríbenos y los borraremos.</p>
+
+<h2>12. Cambios</h2>
+<p>Si cambia algo importante en esta política, actualizaremos esta página y su fecha y lo indicaremos en las novedades de la versión en Google Play.</p>
+</main>
+<footer>DocuMaster · <a href="terminos.html">Términos de uso</a> · <a href="eliminar-cuenta.html">Eliminar la cuenta</a></footer>
+</body>
+</html>

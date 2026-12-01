@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · DocuMaster</title>
+<meta name="description" content="What data DocuMaster handles, why, who it is shared with and how to delete it.">
+<link rel="stylesheet" href="../styles.css">
+<link rel="alternate" hreflang="es" href="../privacidad.html">
+</head>
+<body>
+<header><div class="bar">
+  <a class="brand" href="../index.html">DocuMaster</a>
+  <nav>
+    <a href="privacy.html" aria-current="page">Privacy</a>
+    <a href="terms.html">Terms</a>
+    <a href="delete-account.html">Delete account</a>
+    <a href="../privacidad.html" lang="es">Español</a>
+  </nav>
+</div></header>
+<main>
+<h1>Privacy policy</h1>
+<p class="updated">Last updated: 1 December 2026</p>
+
+<p>DocuMaster is an Android app for viewing, editing, scanning, converting and signing documents. This policy explains what data the app handles, why, who it is shared with and how you can delete it. It describes what the app actually does, feature by feature.</p>
+
+<div class="summary">
+<strong>In short</strong>
+<ul>
+  <li>You can use DocuMaster <strong>without an account</strong>. Almost everything works offline and your documents stay on your phone.</li>
+  <li>Data only leaves the phone for features you choose to use: the account and its cloud, Office to PDF conversion, the cloud AI assistant, Google Drive and Dropbox.</li>
+  <li><strong>We do not sell data.</strong> We show no ads, do no advertising tracking and use no analytics tools.</li>
+  <li>You can delete your account and everything you stored in the cloud from inside the app: <em>Profile → Delete my account</em>.</li>
+</ul>
+</div>
+
+<h2>1. Controller and contact</h2>
+<p>Data is handled by the developer of DocuMaster (package <code>com.tecnodev.documaster</code>). For any question, or to exercise your rights, write to <a href="mailto:cerronsotokleideranthony@gmail.com">cerronsotokleideranthony@gmail.com</a>.</p>
+
+<h2>2. What stays on your phone</h2>
+<p>None of this is <strong>sent to any server</strong>:</p>
+<ul>
+  <li><strong>Documents and files:</strong> the ones you open, create, scan or edit. Also the earlier versions the app keeps (the last 5 of each document) and the «Activity» list (what you did with each document).</li>
+  <li><strong>Scanner and text recognition (OCR):</strong> photos are processed on the phone. Google's document scanner runs inside Google Play services on the phone, and photos are not uploaded.</li>
+  <li><strong>PDF translation and language detection:</strong> done on the phone with Google ML Kit. Only the language packs are downloaded, the first time you use them.</li>
+  <li><strong>On-device AI (Qwen2.5):</strong> the model is downloaded only if you ask for it and works offline. What you ask it never leaves the phone.</li>
+  <li><strong>Digital certificates (certificate signing):</strong> kept in the app's private storage. The certificate password is never stored: you are asked for it every time you sign.</li>
+  <li><strong>Settings and preferences:</strong> theme, language, quick actions and similar.</li>
+</ul>
+
+<h2>3. Data that leaves the phone, feature by feature</h2>
+
+<h3>3.1 Account (optional)</h3>
+<p>You can create an account with your email address (we send you a code) or with your Google account. We store:</p>
+<ul>
+  <li>your email address and a user identifier;</li>
+  <li>your name and profile photo, if you add them (the photo is limited to 1 MB);</li>
+  <li>the technical session data the authentication service needs.</li>
+</ul>
+<p>If you sign in with Google, Google gives us your name, email and public profile photo. The account is managed by <strong>Supabase</strong>, our database and storage provider, on servers in São Paulo (Brazil).</p>
+
+<h3>3.2 Personal cloud and sync (account only)</h3>
+<p>While you are signed in, DocuMaster can store in your private cloud:</p>
+<ul>
+  <li>the documents you sync, with their name, type, size and a fingerprint (hash) used to detect changes;</li>
+  <li>your folders and favourites;</li>
+  <li>«My signatures» (the strokes of your saved signatures);</li>
+  <li>some settings (theme, language and quick actions).</li>
+</ul>
+<p>Everything is stored in Supabase, in a private space: access rules mean <strong>each user can only read and change their own data</strong>. Data travels encrypted (HTTPS).</p>
+
+<h3>3.3 Converting Word, Excel and PowerPoint to PDF</h3>
+<p>If you convert an Office document to PDF while signed in, the file is sent to our conversion function. That function passes it to our own conversion service hosted on Google Cloud (Chile). The file is converted <strong>in memory and is not stored</strong>: you get the PDF back and the file is discarded. We only count how many conversions you make each day, to apply the daily usage limit. Without an account, the conversion is done on the phone.</p>
+
+<h3>3.4 Cloud AI assistant</h3>
+<p>If you use the assistant while signed in, your question and the text of the document you choose are sent, through our server, to <strong>Anthropic</strong> (Claude models), which generates the answer. We do not store the content of those requests. We only count how many you make each day, to apply the daily limit. Anthropic handles this data as a service provider under its commercial terms and <a href="https://www.anthropic.com/legal/privacy">its privacy policy</a>. If you would rather nothing left the phone, use the on-device AI (section 2).</p>
+
+<h3>3.5 Google Drive, Dropbox and OneDrive (optional)</h3>
+<p>If you connect one of these clouds, files travel <strong>directly between your phone and that service</strong>, without passing through our servers:</p>
+<ul>
+  <li><strong>Google Drive:</strong> we only request the <code>drive.file</code> permission, which gives access only to the files you pick or that DocuMaster creates, not to the rest of your Drive.</li>
+  <li><strong>Dropbox:</strong> the files you pick, and the ones you upload from the app.</li>
+  <li><strong>OneDrive:</strong> shown as «Coming soon». When it is available, it will work the same way, with the minimum file permission.</li>
+</ul>
+<p>Access tokens are stored encrypted on the phone. Tapping «Disconnect» deletes them. What these services do with your files is governed by their own privacy policies.</p>
+
+<h3>3.6 Notifications</h3>
+<p>To send you alerts (for example, about sync), we use Google's Firebase Cloud Messaging. If you have an account, we store your device's notification identifier with it. On Android 13 or later, the app asks for your permission before showing notifications.</p>
+
+<h3>3.7 Crash reports</h3>
+<p>If the app closes because of an error, it sends a technical report to Firebase Crashlytics (Google). The report includes the phone model, the Android and app versions, the error trace and an installation identifier. It does not include the content of your documents. You can turn these reports off in <em>Profile → Send crash reports</em>.</p>
+
+<h3>3.8 Google services on the phone</h3>
+<p>The document scanner, text recognition and translation use ML Kit and Google Play services. They process your documents on the phone, but Google may receive technical usage and performance metrics for these features, under its <a href="https://developers.google.com/ml-kit/terms">ML Kit terms</a>. Language packs and the on-device AI model are downloaded from Google and GitHub servers.</p>
+
+<h2>4. Android permissions</h2>
+<table>
+<thead><tr><th>Permission</th><th>What it is for</th></tr></thead>
+<tbody>
+<tr><td>Camera</td><td>Scanning documents with DocuMaster's own camera and taking a profile photo. Only used when you open it.</td></tr>
+<tr><td>All files access</td><td>Optional, only for «My storage»: browsing and organising the documents on your phone like a file manager. Without this permission, the app works with the system file picker.</td></tr>
+<tr><td>Storage (Android 10 or earlier)</td><td>Reading and saving documents on older phones.</td></tr>
+<tr><td>Internet and network state</td><td>Account, cloud, conversion, cloud assistant and downloads. The app checks for a connection before trying.</td></tr>
+<tr><td>Notifications</td><td>Showing app alerts.</td></tr>
+<tr><td>Foreground service, wake lock and boot</td><td>Finishing long downloads (such as the AI model) and pending syncs, even if you close the app or restart the phone.</td></tr>
+<tr><td>NFC, fingerprint and biometrics</td><td>Declared by Microsoft's sign-in library (for security keys), which is included for OneDrive. DocuMaster does not use them for anything else.</td></tr>
+</tbody>
+</table>
+
+<h2>5. Why we use data, and on what basis</h2>
+<ul>
+  <li><strong>To provide the service you ask for</strong> (account, cloud, conversion, assistant, notifications): it is necessary to deliver what you use.</li>
+  <li><strong>To keep the app stable</strong> (crash reports) and <strong>to prevent abuse</strong> (daily conversion and AI limits): this is our legitimate interest, and you can turn crash reports off.</li>
+  <li><strong>We do not use your data for advertising, for profiling you, or to train AI models.</strong></li>
+</ul>
+
+<h2>6. Who it is shared with</h2>
+<p>Only with the providers that make each feature work, acting as processors:</p>
+<table>
+<thead><tr><th>Provider</th><th>What it receives</th></tr></thead>
+<tbody>
+<tr><td>Supabase</td><td>Account, profile, personal cloud and sync, usage counters.</td></tr>
+<tr><td>Google (Cloud, Firebase, ML Kit, sign-in)</td><td>Files being converted (not stored), notification identifier, crash reports, Google sign-in and ML Kit technical metrics.</td></tr>
+<tr><td>Anthropic</td><td>Questions and text sent to the cloud assistant.</td></tr>
+<tr><td>Google Drive, Dropbox, Microsoft</td><td>Only if you connect your account on that service.</td></tr>
+</tbody>
+</table>
+<p>We do not sell or rent data. We would only hand it to an authority if the law requires us to.</p>
+
+<h2>7. International transfers</h2>
+<p>Some providers process data outside your country: Brazil (Supabase), Chile (conversion), the United States and other countries (Google, Anthropic). In every case, data travels encrypted and the providers apply security measures standard in their industry.</p>
+
+<h2>8. How long data is kept</h2>
+<ul>
+  <li><strong>Account and cloud:</strong> for as long as you keep the account. If you delete it, your cloud files, photo, profile and everything synced are deleted at once. The provider's internal backups are rotated periodically.</li>
+  <li><strong>Files sent for conversion and assistant requests:</strong> we do not store them. Daily usage counters are deleted with the account.</li>
+  <li><strong>Crash reports:</strong> kept by Firebase Crashlytics for a limited time (90 days, according to Google).</li>
+  <li><strong>On the phone:</strong> until you delete them or uninstall the app. If Android backup is turned on, the system may include the app's documents and settings in your Google backup (the session is excluded).</li>
+</ul>
+
+<h2>9. Security</h2>
+<p>Connections are encrypted (HTTPS/TLS). The personal cloud has rules that stop one user from seeing another user's data. The session and the access to connected clouds are stored encrypted on the phone. Service keys live on the server and are never inside the app.</p>
+
+<h2>10. Your rights</h2>
+<p>You can access, correct or delete your data, object to its processing or ask for a copy. Much of this can be done in the app: edit your profile, turn off crash reports, disconnect clouds and delete your account. For anything else, write to <a href="mailto:cerronsotokleideranthony@gmail.com">cerronsotokleideranthony@gmail.com</a> and we will reply within a reasonable time. You can also complain to the data protection authority of your country (in Peru, the Autoridad Nacional de Protección de Datos Personales). How to delete everything, step by step: <a href="delete-account.html">Delete your account and data</a>.</p>
+
+<h2>11. Children</h2>
+<p>DocuMaster is not directed at children under 14 and does not knowingly collect data from children under that age. If you believe a child has given us data, write to us and we will delete it.</p>
+
+<h2>12. Changes</h2>
+<p>If something important changes in this policy, we will update this page and its date and mention it in the release notes on Google Play.</p>
+<p><em>The Spanish version of this policy prevails in case of discrepancy.</em></p>
+</main>
+<footer>DocuMaster · <a href="terms.html">Terms of use</a> · <a href="delete-account.html">Delete your account</a></footer>
+</body>
+</html>
