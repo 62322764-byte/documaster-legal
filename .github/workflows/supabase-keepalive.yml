@@ -1,0 +1,29 @@
+# Mantiene activo el proyecto de Supabase de DocuMaster.
+# Los proyectos gratuitos se pausan tras 7 días sin actividad; esto hace una lectura mínima
+# cada 3 días. Usa la clave pública (anon), guardada como secreto del repositorio. Con RLS no
+# devuelve datos de nadie, pero cuenta como actividad de la base de datos.
+name: Supabase keepalive
+
+on:
+  schedule:
+    - cron: "17 12 */3 * *" # cada 3 días, a las 12:17 UTC
+  workflow_dispatch: {}
+
+permissions: {}
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Consulta mínima a la base de datos
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
+        run: |
+          code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 30 \
+            -H "apikey: $SUPABASE_ANON_KEY" \
+            -H "Authorization: Bearer $SUPABASE_ANON_KEY" \
+            "${SUPABASE_URL%/}/rest/v1/profiles?select=id&limit=1")
+          echo "Respuesta de Supabase: HTTP $code"
+          test "$code" = "200"
